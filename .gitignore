@@ -1,2 +1,29 @@
-.idea
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+prod.env
+*.env
+
+# Build artifacts
 /bin/
+bin/
+dist/
+build/
+*.out
+*.test
+coverage.out
+
+# Go workspace/cache files
+go.work
+go.work.sum
+
+# IDE/editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db

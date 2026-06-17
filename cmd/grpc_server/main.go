@@ -16,8 +16,8 @@ import (
 	"google.golang.org/grpc/reflection"
 	"google.golang.org/protobuf/types/known/emptypb"
 
-	"github.com/HpPpL/microservices_course_chat-server/internal/config"
-	desc "github.com/HpPpL/microservices_course_chat-server/pkg/chat_server_v1"
+	"github.com/HpPpL-archive/go-microservices-course-chat-server/internal/config"
+	desc "github.com/HpPpL-archive/go-microservices-course-chat-server/pkg/chat_server_v1"
 )
 
 // Path to config

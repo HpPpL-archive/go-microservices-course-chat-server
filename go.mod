@@ -1,4 +1,4 @@
-module github.com/HpPpL/microservices_course_chat-server
+module github.com/HpPpL-archive/go-microservices-course-chat-server
 
 go 1.21
 
