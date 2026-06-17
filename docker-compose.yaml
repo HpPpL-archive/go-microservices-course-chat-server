@@ -20,5 +20,7 @@ services:
       context: .
       dockerfile: migration.Dockerfile
     restart: on-failure
-    environment:
-      DB_HOST: pg
+    env_file:
+      - .env
+    depends_on:
+      - pg

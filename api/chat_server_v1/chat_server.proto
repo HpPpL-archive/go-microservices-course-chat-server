@@ -5,7 +5,7 @@ package chat_server_v1;
 import "google/protobuf/timestamp.proto";
 import "google/protobuf/empty.proto";
 
-option go_package="github.com/HpPpL/microservices_course_chat-server/pkg/chat_server_v1;chat_server_v1";
+option go_package="github.com/HpPpL-archive/go-microservices-course-chat-server/pkg/chat_server_v1;chat_server_v1";
 
 service ChatServerV1{
   rpc Create(CreateRequest) returns (CreateResponse);
